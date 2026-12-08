@@ -74,6 +74,24 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-list {
+  margin-bottom: 8px;
+  list-style: none;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.unregister-button {
+  padding: 4px 8px;
+  font-size: 13px;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
